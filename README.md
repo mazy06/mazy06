@@ -24,6 +24,31 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
   </picture>
 </p>
 
+## 🎌 La minute anime
+
+<table>
+  <tr>
+    <td width="450" align="center" valign="top">
+      <p>« Tu gères le front, le back, les tests et la prod ? »<br>Moi, seul sur le projet…</p>
+      <a href="https://tenor.com/view/naruto-shadow-clone-jutsu-anime-gif-15938044">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://media.tenor.com/roef5wXfkaMAAAAe/naruto-shadow-clone-jutsu.gif">
+          <img width="100%" src="https://media.tenor.com/roef5wXfkaMAAAAC/naruto-shadow-clone-jutsu.gif" alt="Naruto se démultiplie pour tout faire à la fois.">
+        </picture>
+      </a>
+    </td>
+    <td width="450" align="center" valign="top">
+      <p>« Tu renommes juste une variable, promis ? »<br>Moi, deux minutes plus tard…</p>
+      <a href="https://tenor.com/view/levi-cleaning-gif-20456961">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://media.tenor.com/3qMpteAM6H8AAAAe/levi-cleaning.gif">
+          <img width="100%" src="https://media.tenor.com/3qMpteAM6H8AAAAC/levi-cleaning.gif" alt="Livaï sort son matériel pour un grand nettoyage.">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <picture>
     <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/activity/github-mobile-fixe.svg">
