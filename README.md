@@ -43,27 +43,37 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/virtualthread-main"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/threads.svg"><img src="./assets/projects/threads-anime.svg" width="48" alt=""></picture><br><strong>Threads virtuels</strong></a>
-      <p>Tester un appel bloquant entre deux services Java.</p>
-      <a href="https://github.com/mazy06/virtualthread-main">Code</a> · <a href="https://github.com/mazy06/virtualthread-blocker">Serveur</a>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/mindmap"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/mindmap.svg"><img src="./assets/projects/mindmap-anime.svg" width="48" alt=""></picture><br><strong>Mind&#8203;Map</strong></a><br>
+      <sup>Cartes mentales</sup><br>
+      <a href="https://mindmap-inky.vercel.app/">Démo ↗</a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/java-react-interview-trainer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/quiz.svg"><img src="./assets/projects/quiz-anime.svg" width="48" alt=""></picture><br><strong>Quiz Java &amp; React</strong></a>
-      <p>Préparer un entretien avec des quiz adaptatifs.</p>
-      <a href="https://github.com/mazy06/java-react-interview-trainer">Code</a> · <a href="https://java-react-interview-trainer.vercel.app/">Démo ↗</a>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/NutriNation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/nutri.svg"><img src="./assets/projects/nutri-anime.svg" width="48" alt=""></picture><br><strong>Nutri&#8203;Nation</strong></a><br>
+      <sup>Apports par repas</sup><br>
+      <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a>
+    </td>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/intendant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/intendant.svg"><img src="./assets/projects/intendant-anime.svg" width="48" alt=""></picture><br><strong>Intendant</strong></a><br>
+      <sup>Audit de factures</sup><br>
+      <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo ↗</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/NutriNation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/nutri.svg"><img src="./assets/projects/nutri-anime.svg" width="48" alt=""></picture><br><strong>NutriNation</strong></a>
-      <p>Calculer les apports par repas et par portion.</p>
-      <a href="https://github.com/mazy06/NutriNation">Code</a> · <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/java-react-interview-trainer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/quiz.svg"><img src="./assets/projects/quiz-anime.svg" width="48" alt=""></picture><br><strong>Quiz Java &amp; React</strong></a><br>
+      <sup>Entretien blanc</sup><br>
+      <a href="https://java-react-interview-trainer.vercel.app/">Démo ↗</a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/intendant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/intendant.svg"><img src="./assets/projects/intendant-anime.svg" width="48" alt=""></picture><br><strong>Intendant</strong></a>
-      <p>Vérifier des factures avec des agents IA.</p>
-      <a href="https://github.com/mazy06/intendant">Code</a> · <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo ↗</a>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/virtualthread-main"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/threads.svg"><img src="./assets/projects/threads-anime.svg" width="48" alt=""></picture><br><strong>Threads virtuels</strong></a><br>
+      <sup>Appels bloquants</sup><br>
+      <a href="https://github.com/mazy06/virtualthread-blocker">Serveur ↗</a>
+    </td>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/SalesTaxes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/salestaxes.svg"><img src="./assets/projects/salestaxes-anime.svg" width="48" alt=""></picture><br><strong>Sales&#8203;Taxes</strong></a><br>
+      <sup>Calcul des taxes</sup><br>
+      <a href="https://github.com/mazy06/SalesTaxes/blob/main/src/test/resources/json/output_2.json">Ticket ↗</a>
     </td>
   </tr>
 </table>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>SalesTaxes · impression du ticket</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <defs><clipPath id="feed"><rect x="3" y="0" width="12" height="11"/></clipPath></defs>
+    <path fill="#5684eb" d="M2 9h14v1H2ZM1 10h1v1H1ZM16 10h1v1H16ZM1 11h1v1H1ZM16 11h1v1H16ZM1 12h15v1H1ZM1 13h1v1H1ZM1 14h1v1H1Z"/>
+    <path fill="#9cddff" d="M2 10h14v1H2Z"/>
+    <path fill="#243653" d="M2 11h14v1H2ZM2 15h14v1H2Z"/>
+    <path fill="#41557b" d="M16 12h1v1H16ZM2 13h9v1H2ZM14 13h3v1H14ZM2 14h15v1H2ZM3 16h2v1H3ZM13 16h2v1H13Z"/>
+    <path fill="#57f4e3" d="M11 13h3v1H11Z"/>
+    <path fill="#122644" d="M3 11h12v1H3Z"/>
+  <g clip-path="url(#feed)">
+  <g class="ticket">
+    <path fill="#f4f4ff" d="M3 0h1v1H3ZM5 0h3v1H5ZM9 0h3v1H9ZM13 0h2v1H13ZM3 1h12v1H3ZM3 2h2v1H3ZM9 2h1v1H9ZM14 2h1v1H14ZM3 3h12v1H3ZM3 4h2v1H3ZM9 4h2v1H9ZM14 4h1v1H14ZM3 5h12v1H3ZM3 6h2v1H3ZM8 6h2v1H8ZM14 6h1v1H14ZM3 7h12v1H3ZM3 8h2v1H3ZM14 8h1v1H14ZM3 9h12v1H3ZM3 10h12v1H3ZM3 11h12v1H3Z"/>
+    <path fill="#5684eb" d="M5 2h4v1H5ZM10 2h3v1H10Z"/>
+    <path fill="#9cddff" d="M13 2h1v1H13ZM13 4h1v1H13ZM13 6h1v1H13ZM13 8h1v1H13Z"/>
+    <path fill="#41557b" d="M5 4h4v1H5ZM11 4h2v1H11ZM5 6h3v1H5ZM10 6h3v1H10Z"/>
+    <path fill="#1cb5b6" d="M5 8h8v1H5Z"/>
+  </g>
+  </g>
+  <g class="led" opacity="0">
+    <path fill="#62e9a1" d="M3 13h2v1H3Z"/>
+  </g>
+  <g class="coin">
+    <path fill="#ff9650" d="M13 10h5v1H13ZM12 11h1v1H12ZM11 12h1v1H11ZM19 12h1v1H19ZM11 13h1v1H11ZM14 13h3v1H14ZM19 13h1v1H19ZM11 14h1v1H11ZM15 14h1v1H15ZM19 14h1v1H19ZM11 15h1v1H11ZM14 15h3v1H14ZM19 15h1v1H19ZM11 16h1v1H11ZM19 16h1v1H19ZM12 17h7v1H12Z"/>
+    <path fill="#ffde83" d="M13 11h6v1H13ZM12 12h2v1H12ZM17 12h2v1H17ZM12 13h1v1H12ZM17 13h2v1H17ZM12 14h1v1H12ZM14 14h1v1H14ZM16 14h3v1H16ZM12 15h1v1H12ZM17 15h2v1H17ZM12 16h7v1H12Z"/>
+    <path fill="#fff4bf" d="M14 12h1v1H14ZM13 13h1v1H13ZM13 14h1v1H13ZM13 15h1v1H13Z"/>
+    <path fill="#f4f4ff" d="M15 12h2v1H15Z"/>
+    <path fill="#de3980" d="M13 18h5v1H13Z"/>
+  </g>
+  <g class="shine" opacity="0">
+    <path fill="#fff4bf" d="M17 6h1v1H17ZM15 8h1v1H15ZM19 8h1v1H19ZM17 10h1v1H17Z"/>
+    <path fill="#f4f4ff" d="M17 7h1v1H17ZM16 8h3v1H16ZM17 9h1v1H17Z"/>
+  </g>
+  </g>
+</svg>

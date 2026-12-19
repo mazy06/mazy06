@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>MindMap · idées reliées</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .route { animation: trace 6s linear infinite }
+      .sparkle { animation: pulse 6s step-end infinite }
+      .edge1 { animation-delay:-4.5s }
+      .edge2 { animation-delay:-3s }
+      .edge3 { animation-delay:-1.5s }
+      .core { animation: core 1.5s step-end infinite }
+      @keyframes trace {
+        0% { opacity:1; stroke-dashoffset:3 }
+        13% { opacity:1; stroke-dashoffset:-7 }
+        14%,100% { opacity:0; stroke-dashoffset:-9 }
+      }
+      @keyframes pulse { 0%,19%,100% {opacity:0} 11% {opacity:1} 14% {opacity:.55} }
+      @keyframes core { 0%, 19%, 100% {opacity:1} 6% {opacity:.68} }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#41557b" d="M3 4h4v1H3ZM14 4h3v1H14ZM6 5h1v1H6ZM14 5h1v1H14ZM6 6h1v1H6ZM14 6h1v1H14ZM6 7h1v1H6ZM14 7h1v1H14ZM6 8h9v1H6ZM5 11h10v1H5ZM5 12h1v1H5ZM14 12h1v1H14ZM5 13h1v1H5ZM14 13h1v1H14ZM5 14h1v1H5ZM14 14h1v1H14ZM3 15h3v1H3ZM14 15h3v1H14Z"/>
+  <g class="route edge0" opacity="0">
+    <path d="M8 8H6V4H3" stroke="#ff75c1" transform="translate(.5 .5)" stroke-width="1" stroke-dasharray="3 13" fill="none"/>
+  </g>
+  <g class="route edge1" opacity="0">
+    <path d="M11 8H14V4H16" stroke="#bc9bff" transform="translate(.5 .5)" stroke-width="1" stroke-dasharray="3 13" fill="none"/>
+  </g>
+  <g class="route edge2" opacity="0">
+    <path d="M11 11H14V15H16" stroke="#ffde83" transform="translate(.5 .5)" stroke-width="1" stroke-dasharray="3 13" fill="none"/>
+  </g>
+  <g class="route edge3" opacity="0">
+    <path d="M8 11H5V15H3" stroke="#62e9a1" transform="translate(.5 .5)" stroke-width="1" stroke-dasharray="3 13" fill="none"/>
+  </g>
+    <path fill="#ff75c1" d="M2 2h3v1H2ZM1 3h1v1H1ZM3 3h2v1H3ZM1 4h4v1H1ZM1 5h3v1H1Z"/>
+    <path fill="#f4f4ff" d="M2 3h1v1H2Z"/>
+    <path fill="#de3980" d="M5 3h1v1H5ZM5 4h1v1H5ZM4 5h2v1H4ZM2 6h3v1H2Z"/>
+  <g class="sparkle edge0" opacity="0">
+    <path fill="#fff4bf" d="M3 2h1v1H3ZM2 3h1v1H2ZM4 3h1v1H4ZM1 4h1v1H1ZM5 4h1v1H5ZM2 5h1v1H2ZM4 5h1v1H4ZM3 6h1v1H3Z"/>
+    <path fill="#f4f4ff" d="M3 3h1v1H3ZM2 4h3v1H2ZM3 5h1v1H3Z"/>
+  </g>
+    <path fill="#bc9bff" d="M15 2h3v1H15ZM14 3h1v1H14ZM16 3h2v1H16ZM14 4h4v1H14ZM14 5h3v1H14Z"/>
+    <path fill="#f4f4ff" d="M15 3h1v1H15Z"/>
+    <path fill="#7355ed" d="M18 3h1v1H18ZM18 4h1v1H18ZM17 5h2v1H17ZM15 6h3v1H15Z"/>
+  <g class="sparkle edge1" opacity="0">
+    <path fill="#fff4bf" d="M16 2h1v1H16ZM15 3h1v1H15ZM17 3h1v1H17ZM14 4h1v1H14ZM18 4h1v1H18ZM15 5h1v1H15ZM17 5h1v1H17ZM16 6h1v1H16Z"/>
+    <path fill="#f4f4ff" d="M16 3h1v1H16ZM15 4h3v1H15ZM16 5h1v1H16Z"/>
+  </g>
+    <path fill="#ffde83" d="M15 13h3v1H15ZM14 14h1v1H14ZM16 14h2v1H16ZM14 15h4v1H14ZM14 16h3v1H14Z"/>
+    <path fill="#f4f4ff" d="M15 14h1v1H15Z"/>
+    <path fill="#ff9650" d="M18 14h1v1H18ZM18 15h1v1H18ZM17 16h2v1H17ZM15 17h3v1H15Z"/>
+  <g class="sparkle edge2" opacity="0">
+    <path fill="#fff4bf" d="M16 13h1v1H16ZM15 14h1v1H15ZM17 14h1v1H17ZM14 15h1v1H14ZM18 15h1v1H18ZM15 16h1v1H15ZM17 16h1v1H17ZM16 17h1v1H16Z"/>
+    <path fill="#f4f4ff" d="M16 14h1v1H16ZM15 15h3v1H15ZM16 16h1v1H16Z"/>
+  </g>
+    <path fill="#62e9a1" d="M2 13h3v1H2ZM1 14h1v1H1ZM3 14h2v1H3ZM1 15h4v1H1ZM1 16h3v1H1Z"/>
+    <path fill="#f4f4ff" d="M2 14h1v1H2Z"/>
+    <path fill="#308977" d="M5 14h1v1H5ZM5 15h1v1H5ZM4 16h2v1H4ZM2 17h3v1H2Z"/>
+  <g class="sparkle edge3" opacity="0">
+    <path fill="#fff4bf" d="M3 13h1v1H3ZM2 14h1v1H2ZM4 14h1v1H4ZM1 15h1v1H1ZM5 15h1v1H5ZM2 16h1v1H2ZM4 16h1v1H4ZM3 17h1v1H3Z"/>
+    <path fill="#f4f4ff" d="M3 14h1v1H3ZM2 15h3v1H2ZM3 16h1v1H3Z"/>
+  </g>
+  <g class="core">
+    <path fill="#57f4e3" d="M8 7h4v1H8ZM7 8h1v1H7ZM11 8h1v1H11ZM7 9h1v1H7ZM11 9h1v1H11ZM7 10h1v1H7ZM11 10h1v1H11ZM7 11h2v1H7ZM10 11h1v1H10Z"/>
+    <path fill="#9cddff" d="M8 8h1v1H8ZM10 10h1v1H10ZM9 11h1v1H9Z"/>
+    <path fill="#f4f4ff" d="M9 8h2v1H9ZM8 9h3v1H8ZM8 10h2v1H8Z"/>
+    <path fill="#1cb5b6" d="M12 8h1v1H12ZM12 9h1v1H12ZM12 10h1v1H12ZM11 11h2v1H11ZM8 12h4v1H8Z"/>
+  </g>
+  </g>
+</svg>
