@@ -20,7 +20,7 @@ Avec Python 3.9 ou une version ultérieure et la CLI GitHub connectée à `mazy0
 - Les commits sont regroupés selon la visibilité actuelle des dépôts auxquels le compte a contribué. Cinq périodes de 73 jours permettent de vérifier le total sans tronquer les résultats journaliers.
 - Le nombre de dépôts correspond aux dépôts possédés par le compte à la date du relevé, forks compris. La répartition par langage exclut les forks et les dépôts sans langage principal détecté. Chaque projet retenu a le même poids.
 - Le calendrier montre des volumes quotidiens agrégés. Aucun nom de dépôt privé, message de commit ou fichier source privé n’est demandé par les requêtes de statistiques.
-- Aucun jeton ni secret ne figure dans les fichiers du projet. Si le dépôt devient public, les agrégats déjà enregistrés dans son historique deviennent eux aussi publics.
+- Aucun jeton ni secret ne figure dans les fichiers du projet. Le README et son historique publient uniquement des chiffres agrégés sur le travail privé. Le workflow vérifie le nom, l’identifiant du dépôt de profil et la branche principale. Il ne se déclenche pas sur les pull requests.
 
 ## Crédits
 

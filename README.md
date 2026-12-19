@@ -15,12 +15,12 @@
 
 **Développeur Java full-stack depuis plus de 8 ans**, j’aide les entreprises à moderniser leurs applications métier et à créer des produits web et mobiles.
 
-De la conception des API à la mise en production, je travaille avec **Spring Boot**, **React** et **TypeScript**. J’accompagne aussi les équipes dans leurs choix d’architecture et leurs revues de code.
+De la conception des API à la mise en production, je travaille avec **Spring Boot**, **Angular**, **React** et **TypeScript**. J’accompagne aussi les équipes dans leurs choix d’architecture et leurs revues de code.
 
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/stack/technologies-mobile.svg">
-    <img width="100%" src="./assets/stack/technologies.svg" alt="Java, Spring, Kafka, TypeScript, React, Vue.js, Python, PostgreSQL, Docker et AWS">
+    <img width="100%" src="./assets/stack/technologies.svg" alt="Java, Spring, Hibernate, Kafka, PostgreSQL, Redis, Python, JUnit, Git, Angular, TypeScript, JavaScript, React, Vue.js, Docker, Kubernetes, Jenkins et AWS">
   </picture>
 </p>
 
@@ -52,38 +52,37 @@ Le total des dépôts correspond à ceux que je possède au moment du relevé. P
 
 ## Projets sur GitHub
 
-<p>
-  <a href="https://github.com/mazy06/virtualthread-main"><img align="left" src="./assets/projects/threads.svg" width="56" alt="Threads virtuels"></a>
-  <strong><a href="https://github.com/mazy06/virtualthread-main">Threads virtuels</a></strong> · <a href="https://github.com/mazy06/virtualthread-blocker">Serveur</a><br>
-  Un appel bloquant entre deux services Java.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/mazy06/java-react-interview-trainer"><img align="left" src="./assets/projects/quiz.svg" width="56" alt="Quiz Java &amp; React"></a>
-  <strong><a href="https://github.com/mazy06/java-react-interview-trainer">Quiz Java &amp; React</a></strong> · <a href="https://java-react-interview-trainer.vercel.app/">Démo ↗</a><br>
-  Des entretiens blancs et des quiz adaptatifs.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/mazy06/NutriNation"><img align="left" src="./assets/projects/nutri.svg" width="56" alt="NutriNation"></a>
-  <strong><a href="https://github.com/mazy06/NutriNation">NutriNation</a></strong> · <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a><br>
-  Le calcul des apports par repas et par portion.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/mazy06/intendant"><img align="left" src="./assets/projects/intendant.svg" width="56" alt="Intendant"></a>
-  <strong><a href="https://github.com/mazy06/intendant">Intendant</a></strong> · <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo (MP4) ↗</a><br>
-  Des agents IA pour contrôler les factures.
-  <br clear="left">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/mazy06/virtualthread-main"><img src="./assets/projects/threads.svg" width="48" alt=""><br><strong>Threads virtuels</strong></a>
+      <p>Tester un appel bloquant entre deux services Java.</p>
+      <a href="https://github.com/mazy06/virtualthread-main">Code</a> · <a href="https://github.com/mazy06/virtualthread-blocker">Serveur</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/mazy06/java-react-interview-trainer"><img src="./assets/projects/quiz.svg" width="48" alt=""><br><strong>Quiz Java &amp; React</strong></a>
+      <p>Préparer un entretien avec des quiz adaptatifs.</p>
+      <a href="https://github.com/mazy06/java-react-interview-trainer">Code</a> · <a href="https://java-react-interview-trainer.vercel.app/">Démo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/mazy06/NutriNation"><img src="./assets/projects/nutri.svg" width="48" alt=""><br><strong>NutriNation</strong></a>
+      <p>Calculer les apports par repas et par portion.</p>
+      <a href="https://github.com/mazy06/NutriNation">Code</a> · <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/mazy06/intendant"><img src="./assets/projects/intendant.svg" width="48" alt=""><br><strong>Intendant</strong></a>
+      <p>Vérifier des factures avec des agents IA.</p>
+      <a href="https://github.com/mazy06/intendant">Code</a> · <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo ↗</a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><a href="https://github.com/mazy06?tab=repositories"><strong>Tous mes dépôts →</strong></a></p>
 
-<details>
-<summary>La pause café ☕</summary>
+<details open>
+<summary><strong>La pause café ☕</strong></summary>
 
 <p align="center">
   <img src="./assets/profile/git-blame.webp" width="100%" alt="Qui a écrit ça ? La commande git blame répond mazy06. Il faut remettre les choses dans leur contexte.">

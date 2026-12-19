@@ -51,9 +51,6 @@ def collect():
     first = last - 364 * ONE
     account = api('user', '--jq', '{login, owned_private_repos, public_repos}')
     require(account['login'] == OWNER, 'Utiliser la session GitHub de mazy06.')
-    # A fine-grained token may not return the private repository count in REST.
-    require(api('repos/mazy06/mazy06', '--jq', '{private}').get('private'),
-            'Le profil doit être privé pour actualiser ces statistiques.')
 
     # Repository totals include forks. Language counts exclude them.
     repos = Counter()
@@ -309,8 +306,9 @@ def main():
     parser.add_argument('--public-only', action='store_true',
                         help='Update public counters and retain the dated private summary.')
     options = parser.parse_args()
-    require(api('repos/mazy06/mazy06', '--jq', '{private}').get('private'),
-            'Le dépôt de profil doit être privé.')
+    profile = api('repos/mazy06/mazy06', '--jq', '{id, full_name}')
+    require(profile == {'id': 1502746511, 'full_name': 'mazy06/mazy06'},
+            'Le dépôt vérifié doit être celui du profil mazy06.')
     public = recent_public()
     data = None if options.public_only else collect()
     require(ASSETS.is_dir(), 'Répertoire de graphiques introuvable.')

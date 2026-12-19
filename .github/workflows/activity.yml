@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.repository == 'mazy06/mazy06' && github.event.repository.private == true && github.ref == 'refs/heads/main'
+    if: github.repository == 'mazy06/mazy06' && github.repository_id == '1502746511' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -42,7 +42,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          test "$(gh api repos/mazy06/mazy06 --jq '.private')" = true
+          test "$(gh api repos/mazy06/mazy06 --jq '.id')" = 1502746511
           git add -- README.md assets/activity/github{,-fixe,-mobile,-mobile-fixe}.svg
           if git diff --cached --quiet; then exit 0; fi
           git diff --cached --check
