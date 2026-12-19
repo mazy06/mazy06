@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Quiz Java et React · réponse validée</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .prompt { animation: prompt 6s step-end infinite }
+      .cursor { animation: type 6s step-end infinite, blink 1s step-end infinite }
+      .key1 { animation: first 6s step-end infinite }
+      .key2 { animation: second 6s step-end infinite }
+      .check { animation: valid 6s step-end infinite }
+      @keyframes prompt { 0%, 85%, 100% {opacity:1} 54% {opacity:0} }
+      @keyframes blink { 0%, 60% {visibility:visible} 61%, 99% {visibility:hidden} }
+      @keyframes type {
+        0%, 85%, 100% { transform:translateX(0); opacity:1 }
+        21% { transform:translateX(2px) }
+        39% { transform:translateX(4px) }
+        54% { opacity:0 }
+      }
+      @keyframes first { 0%,54%,100% {opacity:0} 21% {opacity:1} }
+      @keyframes second { 0%,54%,100% {opacity:0} 39% {opacity:1} }
+      @keyframes valid { 0%,85%,100% {opacity:0} 54% {opacity:1;transform:translateY(1px)} 58% {transform:translateY(0)} }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#41557b" d="M2 2h16v1H2ZM2 3h1v1H2ZM17 3h1v1H17ZM2 4h1v1H2ZM17 4h1v1H17ZM2 5h1v1H2ZM17 5h1v1H17ZM2 6h1v1H2ZM17 6h1v1H17ZM2 7h1v1H2ZM17 7h1v1H17ZM2 8h1v1H2ZM17 8h1v1H17ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM2 11h1v1H2ZM17 11h1v1H17ZM2 12h1v1H2ZM17 12h1v1H17ZM2 13h1v1H2ZM17 13h1v1H17ZM2 14h16v1H2ZM9 15h3v1H9ZM12 16h2v1H12ZM14 17h1v1H14Z"/>
+    <path fill="#f4f4ff" d="M3 3h14v1H3Z"/>
+    <path fill="#9cddff" d="M3 4h1v1H3ZM16 4h1v1H16ZM3 5h1v1H3ZM16 5h1v1H16ZM3 6h1v1H3ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM16 9h1v1H16ZM3 10h1v1H3ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM3 12h14v1H3ZM6 16h6v1H6Z"/>
+    <path fill="#122644" d="M4 4h12v1H4ZM4 5h12v1H4ZM4 6h12v1H4ZM4 7h12v1H4ZM4 8h12v1H4ZM4 9h12v1H4ZM4 10h12v1H4ZM4 11h12v1H4Z"/>
+    <path fill="#5684eb" d="M3 13h12v1H3ZM16 13h1v1H16ZM8 15h1v1H8ZM5 17h9v1H5Z"/>
+    <path fill="#57f4e3" d="M15 13h1v1H15Z"/>
+  <g class="prompt">
+    <path fill="#57f4e3" d="M5 5h2v1H5ZM6 6h2v1H6ZM7 7h2v1H7ZM6 8h2v1H6ZM5 9h2v1H5Z"/>
+  </g>
+  <g class="cursor">
+    <path fill="#ff75c1" d="M9 9h2v1H9Z"/>
+  </g>
+  <g class="key1" opacity="0">
+    <path fill="#bc9bff" d="M9 7h1v1H9ZM9 8h1v1H9ZM9 9h1v1H9Z"/>
+  </g>
+  <g class="key2" opacity="0">
+    <path fill="#9cddff" d="M11 5h1v1H11ZM11 6h1v1H11ZM11 7h1v1H11ZM11 8h1v1H11ZM11 9h1v1H11Z"/>
+  </g>
+  <g class="check" opacity="0">
+    <path fill="#62e9a1" d="M12 5h2v1H12ZM11 6h2v1H11ZM6 7h2v1H6ZM10 7h2v1H10ZM7 8h4v1H7ZM8 9h2v1H8Z"/>
+  </g>
+  </g>
+</svg>

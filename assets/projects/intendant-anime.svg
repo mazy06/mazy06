@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Intendant · assistant robot</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .glance { animation: look 6s step-end infinite }
+      .eyes { animation: eyes 6s step-end infinite }
+      .lids { animation: lids 6s step-end infinite }
+      .mouth { animation: smile 6s step-end infinite }
+      .smile { animation: grin 6s step-end infinite }
+      .signal { animation: ping 6s step-end infinite }
+      @keyframes look {
+        0%, 39%, 90%, 100% { transform:translateX(0) }
+        14% { transform:translateX(-1px) }
+        73% { transform:translateX(1px) }
+      }
+      @keyframes eyes { 0%, 37%, 89%, 100% {opacity:1} 34%, 86% {opacity:0} }
+      @keyframes lids { 0%, 37%, 89%, 100% {opacity:0} 34%, 86% {opacity:1} }
+      @keyframes smile { 0%, 81%, 100% {opacity:1} 59% {opacity:0} }
+      @keyframes grin { 0%, 81%, 100% {opacity:0} 59% {opacity:1} }
+      @keyframes ping { 0%, 62%, 70%, 100% {opacity:0} 57%, 65% {opacity:1} }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#41557b" d="M9 3h2v1H9ZM5 15h1v1H5ZM9 15h2v1H9ZM14 15h1v1H14Z"/>
+    <path fill="#bc9bff" d="M4 4h12v1H4ZM3 5h1v1H3ZM16 5h1v1H16ZM3 6h1v1H3ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM16 9h1v1H16ZM3 10h1v1H3ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM3 12h1v1H3ZM16 12h1v1H16ZM3 13h1v1H3ZM16 13h1v1H16ZM4 16h1v1H4ZM9 16h2v1H9ZM15 16h1v1H15ZM4 17h3v1H4ZM9 17h2v1H9ZM13 17h3v1H13Z"/>
+    <path fill="#f4f4ff" d="M4 5h12v1H4ZM4 6h12v1H4ZM4 7h1v1H4ZM15 7h1v1H15ZM4 8h1v1H4ZM15 8h1v1H15ZM4 9h1v1H4ZM15 9h1v1H15ZM4 10h1v1H4ZM15 10h1v1H15ZM4 11h1v1H4ZM15 11h1v1H15ZM4 12h1v1H4ZM15 12h1v1H15ZM5 16h2v1H5ZM13 16h2v1H13Z"/>
+    <path fill="#7355ed" d="M2 7h1v1H2ZM1 8h2v1H1ZM17 8h2v1H17ZM1 9h2v1H1ZM17 9h2v1H17ZM1 10h2v1H1ZM17 10h2v1H17ZM1 11h2v1H1ZM17 11h2v1H17ZM2 12h1v1H2ZM4 14h12v1H4ZM7 17h2v1H7ZM11 17h2v1H11Z"/>
+    <path fill="#122644" d="M5 7h10v1H5ZM5 8h10v1H5ZM5 9h10v1H5ZM5 10h10v1H5ZM5 11h10v1H5ZM5 12h10v1H5Z"/>
+    <path fill="#0e152c" d="M17 7h1v1H17ZM17 12h1v1H17Z"/>
+    <path fill="#9cddff" d="M4 13h12v1H4ZM7 16h2v1H7ZM11 16h2v1H11Z"/>
+    <path fill="#243653" d="M6 15h3v1H6ZM11 15h3v1H11Z"/>
+    <path fill="#57f4e3" d="M9 1h2v1H9ZM9 2h2v1H9Z"/>
+  <g class="glance">
+  <g class="eyes">
+    <path fill="#57f4e3" d="M7 8h2v1H7ZM11 8h2v1H11ZM7 9h2v1H7ZM11 9h2v1H11Z"/>
+  </g>
+  <g class="lids" opacity="0">
+    <path fill="#57f4e3" d="M7 9h2v1H7ZM11 9h2v1H11Z"/>
+  </g>
+  </g>
+  <g class="mouth">
+    <path fill="#1cb5b6" d="M8 11h4v1H8Z"/>
+  </g>
+  <g class="smile" opacity="0">
+    <path fill="#57f4e3" d="M7 10h1v1H7ZM12 10h1v1H12ZM8 11h4v1H8Z"/>
+  </g>
+  <g class="signal" opacity="0">
+    <path fill="#ff75c1" d="M6 0h1v1H6ZM9 0h2v1H9ZM13 0h1v1H13ZM7 1h1v1H7ZM12 1h1v1H12Z"/>
+    <path fill="#f4f4ff" d="M9 1h2v1H9ZM9 2h2v1H9Z"/>
+  </g>
+  </g>
+</svg>

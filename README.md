@@ -44,24 +44,24 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/virtualthread-main"><img src="./assets/projects/threads.svg" width="48" alt=""><br><strong>Threads virtuels</strong></a>
+      <a href="https://github.com/mazy06/virtualthread-main"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/threads.svg"><img src="./assets/projects/threads-anime.svg" width="48" alt=""></picture><br><strong>Threads virtuels</strong></a>
       <p>Tester un appel bloquant entre deux services Java.</p>
       <a href="https://github.com/mazy06/virtualthread-main">Code</a> · <a href="https://github.com/mazy06/virtualthread-blocker">Serveur</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/java-react-interview-trainer"><img src="./assets/projects/quiz.svg" width="48" alt=""><br><strong>Quiz Java &amp; React</strong></a>
+      <a href="https://github.com/mazy06/java-react-interview-trainer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/quiz.svg"><img src="./assets/projects/quiz-anime.svg" width="48" alt=""></picture><br><strong>Quiz Java &amp; React</strong></a>
       <p>Préparer un entretien avec des quiz adaptatifs.</p>
       <a href="https://github.com/mazy06/java-react-interview-trainer">Code</a> · <a href="https://java-react-interview-trainer.vercel.app/">Démo ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/NutriNation"><img src="./assets/projects/nutri.svg" width="48" alt=""><br><strong>NutriNation</strong></a>
+      <a href="https://github.com/mazy06/NutriNation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/nutri.svg"><img src="./assets/projects/nutri-anime.svg" width="48" alt=""></picture><br><strong>NutriNation</strong></a>
       <p>Calculer les apports par repas et par portion.</p>
       <a href="https://github.com/mazy06/NutriNation">Code</a> · <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/mazy06/intendant"><img src="./assets/projects/intendant.svg" width="48" alt=""><br><strong>Intendant</strong></a>
+      <a href="https://github.com/mazy06/intendant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/intendant.svg"><img src="./assets/projects/intendant-anime.svg" width="48" alt=""></picture><br><strong>Intendant</strong></a>
       <p>Vérifier des factures avec des agents IA.</p>
       <a href="https://github.com/mazy06/intendant">Code</a> · <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo ↗</a>
     </td>
