@@ -1,5 +1,9 @@
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/fixe/nice-mobile-nuit.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/fixe/nice-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/fixe/nice-nuit.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/fixe/nice.svg">
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/nice-mobile-nuit.svg">
   <source media="(max-width: 640px)" srcset="./assets/nice-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/nice-nuit.svg">
