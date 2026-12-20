@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Spring Security Endpoint Map · adresse ouverte, puis protégée</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .hoop { animation: hoop 6s step-end infinite }
+      .open { animation: open 6s step-end infinite }
+      .shut { animation: shut 6s step-end infinite }
+      .alert { animation: alert 6s step-end infinite }
+      @keyframes hoop { 0%,100% { transform:none } 8% { transform:translateY(-1px) } 12%,46% { transform:translateY(-2px) } 50% { transform:translateY(-1px) } 54% { transform:none } }
+      @keyframes open { 0%,54%,100% { opacity:0 } 12% { opacity:1 } }
+      @keyframes shut { 0%,92%,100% { opacity:0 } 54% { opacity:1 } }
+      @keyframes alert { 0%,22%,32%,42%,100% { opacity:0 } 17%,27%,37% { opacity:1 } }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <g class="hoop">
+    <path fill="#f4f4ff" d="M8 3h4v1H8ZM7 4h6v1H7ZM6 5h3v1H6ZM11 5h1v1H11ZM6 6h2v1H6ZM6 7h2v1H6ZM6 8h2v1H6ZM6 9h2v1H6Z"/>
+    <path fill="#9cddff" d="M12 5h2v1H12ZM12 6h2v1H12ZM12 7h2v1H12ZM12 8h2v1H12ZM12 9h2v1H12Z"/>
+  </g>
+    <path fill="#9cddff" d="M4 9h12v1H4ZM4 10h1v1H4ZM4 11h1v1H4ZM4 12h1v1H4ZM4 13h1v1H4ZM4 14h1v1H4ZM4 15h1v1H4ZM4 16h1v1H4Z"/>
+    <path fill="#5684eb" d="M5 10h10v1H5ZM5 11h10v1H5ZM5 12h4v1H5ZM11 12h4v1H11ZM5 13h4v1H5ZM11 13h4v1H11ZM5 14h4v1H5ZM11 14h4v1H11ZM5 15h10v1H5ZM5 16h10v1H5Z"/>
+    <path fill="#41557b" d="M15 10h1v1H15ZM15 11h1v1H15ZM15 12h1v1H15ZM15 13h1v1H15ZM15 14h1v1H15ZM15 15h1v1H15ZM15 16h1v1H15ZM4 17h12v1H4Z"/>
+    <path fill="#122644" d="M9 12h2v1H9ZM9 13h2v1H9ZM9 14h2v1H9Z"/>
+  <g class="open" opacity="0">
+    <path fill="#ff75c1" d="M4 9h12v1H4ZM4 10h1v1H4ZM4 11h1v1H4ZM4 12h1v1H4ZM4 13h1v1H4ZM4 14h1v1H4ZM4 15h1v1H4ZM4 16h1v1H4Z"/>
+    <path fill="#de3980" d="M5 10h11v1H5ZM5 11h11v1H5ZM5 12h4v1H5ZM11 12h5v1H11ZM5 13h4v1H5ZM11 13h5v1H11ZM5 14h4v1H5ZM11 14h5v1H11ZM5 15h11v1H5ZM5 16h11v1H5ZM4 17h12v1H4Z"/>
+    <path fill="#122644" d="M9 12h2v1H9ZM9 13h2v1H9ZM9 14h2v1H9Z"/>
+  </g>
+  <g class="shut" opacity="0">
+    <path fill="#62e9a1" d="M4 9h12v1H4ZM4 10h1v1H4ZM4 11h1v1H4ZM4 12h1v1H4ZM4 13h1v1H4ZM4 14h1v1H4ZM4 15h1v1H4ZM4 16h1v1H4Z"/>
+    <path fill="#308977" d="M5 10h11v1H5ZM5 11h8v1H5ZM15 11h1v1H15ZM5 12h7v1H5ZM14 12h2v1H14ZM5 13h1v1H5ZM8 13h3v1H8ZM13 13h3v1H13ZM5 14h2v1H5ZM9 14h1v1H9ZM12 14h4v1H12ZM5 15h3v1H5ZM11 15h5v1H11ZM5 16h4v1H5ZM10 16h6v1H10ZM4 17h12v1H4Z"/>
+    <path fill="#f4f4ff" d="M13 11h2v1H13ZM12 12h2v1H12ZM6 13h2v1H6ZM11 13h2v1H11ZM7 14h2v1H7ZM10 14h2v1H10ZM8 15h3v1H8ZM9 16h1v1H9Z"/>
+  </g>
+  <g class="alert" opacity="0">
+    <path fill="#ff75c1" d="M2 2h1v1H2ZM1 3h2v1H1Z"/>
+    <path fill="#ff75c1" d="M17 2h1v1H17ZM17 3h2v1H17Z"/>
+  </g>
+  </g>
+</svg>

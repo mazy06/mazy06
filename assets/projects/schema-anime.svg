@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Entity Schema Comparator · une colonne manquante ajoutée</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .w1 { animation: w1 6s step-end infinite }
+      .w2 { animation: w2 6s step-end infinite }
+      .gap { animation: gap 6s step-end infinite }
+      .add { animation: add 6s step-end infinite }
+      @keyframes w1 { 0%,96%,100% { opacity:0 } 8% { opacity:1 } }
+      @keyframes w2 { 0%,96%,100% { opacity:0 } 16% { opacity:1 } }
+      @keyframes gap { 0%,32%,42%,52%,100% { opacity:0 } 25%,37%,47% { opacity:1 } }
+      @keyframes add { 0%,96%,100% { opacity:0 } 58% { opacity:1; transform:translateX(1px) } 62% { opacity:1; transform:none } }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#bc9bff" d="M1 2h7v1H1ZM1 3h1v1H1ZM1 4h1v1H1ZM1 5h1v1H1ZM1 6h1v1H1ZM1 7h1v1H1ZM1 8h1v1H1ZM1 9h1v1H1ZM1 10h1v1H1ZM1 11h1v1H1ZM1 12h1v1H1ZM1 13h1v1H1ZM1 14h1v1H1Z"/>
+    <path fill="#7355ed" d="M2 3h6v1H2ZM7 4h1v1H7ZM7 5h1v1H7ZM7 6h1v1H7ZM7 7h1v1H7ZM7 8h1v1H7ZM7 9h1v1H7ZM7 10h1v1H7ZM7 11h1v1H7ZM7 12h1v1H7ZM7 13h1v1H7ZM7 14h1v1H7ZM1 15h7v1H1Z"/>
+    <path fill="#f4f4ff" d="M2 4h4v1H2ZM2 7h3v1H2ZM2 10h4v1H2ZM2 13h2v1H2Z"/>
+    <path fill="#122644" d="M6 4h1v1H6ZM2 5h5v1H2ZM2 6h5v1H2ZM5 7h2v1H5ZM2 8h5v1H2ZM2 9h5v1H2ZM6 10h1v1H6ZM2 11h5v1H2ZM2 12h5v1H2ZM4 13h3v1H4ZM2 14h5v1H2Z"/>
+    <path fill="#9cddff" d="M12 2h7v1H12ZM12 3h1v1H12ZM12 4h1v1H12ZM12 5h1v1H12ZM12 6h1v1H12ZM12 7h1v1H12ZM12 8h1v1H12ZM12 9h1v1H12ZM12 10h1v1H12ZM12 11h1v1H12ZM12 12h1v1H12ZM12 13h1v1H12ZM12 14h1v1H12Z"/>
+    <path fill="#5684eb" d="M13 3h6v1H13ZM18 4h1v1H18ZM18 5h1v1H18ZM18 6h1v1H18ZM18 7h1v1H18ZM18 8h1v1H18ZM18 9h1v1H18ZM18 10h1v1H18ZM18 11h1v1H18ZM18 12h1v1H18ZM18 13h1v1H18ZM18 14h1v1H18ZM12 15h7v1H12Z"/>
+    <path fill="#122644" d="M13 4h1v1H13ZM13 5h5v1H13ZM13 6h5v1H13ZM13 7h1v1H13ZM17 7h1v1H17ZM13 8h5v1H13ZM13 9h5v1H13ZM13 10h5v1H13ZM13 11h5v1H13ZM13 12h5v1H13ZM13 13h1v1H13ZM16 13h2v1H16ZM13 14h5v1H13Z"/>
+    <path fill="#f4f4ff" d="M14 4h4v1H14ZM14 7h3v1H14ZM14 13h2v1H14Z"/>
+  <g class="w1">
+    <path fill="#57f4e3" d="M8 4h4v1H8Z"/>
+    <path fill="#57f4e3" d="M8 7h4v1H8Z"/>
+  </g>
+  <g class="w2">
+    <path fill="#57f4e3" d="M8 13h4v1H8Z"/>
+  </g>
+  <g class="gap" opacity="0">
+    <path fill="#ff75c1" d="M8 10h1v1H8ZM11 10h1v1H11Z"/>
+    <path fill="#ff75c1" d="M12 9h7v1H12ZM12 10h1v1H12ZM18 10h1v1H18ZM12 11h7v1H12Z"/>
+  </g>
+  <g class="add">
+    <path fill="#62e9a1" d="M8 10h4v1H8Z"/>
+    <path fill="#62e9a1" d="M14 10h4v1H14Z"/>
+  </g>
+  </g>
+</svg>

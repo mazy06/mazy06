@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Spring Transaction Analyzer · transaction annulée ou validée</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .turn { animation: turn 6s step-end infinite; transform-box: fill-box; transform-origin: center }
+      .bad { animation: bad 6s step-end infinite }
+      .ok { animation: ok 6s step-end infinite }
+      .left { animation: left 6s step-end infinite }
+      .right { animation: right 6s step-end infinite }
+      @keyframes turn { 0%,100% { opacity:1; transform:rotate(0) } 18% { opacity:1; transform:rotate(-90deg) } 23% { opacity:1; transform:rotate(-180deg) } 28% { opacity:1; transform:rotate(-270deg) } 33% { opacity:1; transform:rotate(-360deg) } 48%,90% { opacity:0 } 94% { opacity:1; transform:none } }
+      @keyframes bad { 0%,12%,20%,100% { opacity:0 } 8%,16% { opacity:1 } }
+      @keyframes ok { 0%,90%,100% { opacity:0 } 48% { opacity:1; transform:translateY(1px) } 52% { opacity:1; transform:translateY(0) } }
+      @keyframes left { 0%,52%,100% { transform:none } 48% { transform:translateX(1px) } }
+      @keyframes right { 0%,52%,100% { transform:none } 48% { transform:translateX(-1px) } }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <g class="left">
+    <path fill="#f4f4ff" d="M1 2h4v1H1ZM1 3h3v1H1ZM1 4h2v1H1ZM1 5h2v1H1ZM1 6h2v1H1ZM1 7h2v1H1ZM1 8h2v1H1ZM1 9h2v1H1ZM1 10h2v1H1ZM1 11h2v1H1ZM1 12h2v1H1ZM1 13h2v1H1ZM1 14h1v1H1ZM1 15h1v1H1ZM1 16h3v1H1ZM1 17h1v1H1Z"/>
+    <path fill="#9cddff" d="M4 3h1v1H4ZM2 14h1v1H2ZM2 15h1v1H2ZM4 16h1v1H4ZM2 17h3v1H2Z"/>
+  </g>
+  <g class="right">
+    <path fill="#f4f4ff" d="M15 2h4v1H15ZM16 3h3v1H16ZM17 4h2v1H17ZM17 5h2v1H17ZM17 6h2v1H17ZM17 7h2v1H17ZM17 8h2v1H17ZM17 9h2v1H17ZM17 10h2v1H17ZM17 11h2v1H17ZM17 12h2v1H17ZM17 13h2v1H17ZM18 14h1v1H18ZM18 15h1v1H18ZM16 16h3v1H16ZM18 17h1v1H18Z"/>
+    <path fill="#9cddff" d="M15 3h1v1H15ZM17 14h1v1H17ZM17 15h1v1H17ZM15 16h1v1H15ZM15 17h3v1H15Z"/>
+  </g>
+  <g class="turn">
+    <path fill="#ffde83" d="M8 5h4v1H8ZM6 6h6v1H6ZM6 7h2v1H6ZM5 8h2v1H5ZM5 9h2v1H5ZM5 10h2v1H5Z"/>
+    <path fill="#ff9650" d="M12 6h2v1H12ZM12 7h2v1H12ZM13 8h2v1H13ZM13 9h2v1H13ZM9 10h1v1H9ZM13 10h2v1H13ZM6 11h1v1H6ZM8 11h2v1H8ZM12 11h2v1H12ZM7 12h7v1H7ZM8 13h5v1H8ZM9 14h2v1H9Z"/>
+  </g>
+  <g class="bad" opacity="0">
+    <path fill="#ff75c1" d="M8 8h2v1H8ZM8 9h1v1H8ZM8 12h1v1H8Z"/>
+    <path fill="#de3980" d="M9 9h1v1H9ZM8 10h2v1H8ZM9 12h1v1H9Z"/>
+  </g>
+  <g class="ok" opacity="0">
+    <path fill="#62e9a1" d="M12 7h3v1H12ZM11 8h3v1H11ZM5 9h2v1H5ZM10 9h3v1H10ZM5 10h3v1H5ZM9 10h3v1H9ZM6 11h5v1H6ZM7 12h3v1H7ZM8 13h1v1H8Z"/>
+    <path fill="#308977" d="M14 8h1v1H14ZM13 9h1v1H13ZM12 10h1v1H12ZM5 11h1v1H5ZM11 11h1v1H11ZM6 12h1v1H6ZM10 12h1v1H10ZM7 13h1v1H7ZM9 13h1v1H9Z"/>
+  </g>
+  </g>
+</svg>

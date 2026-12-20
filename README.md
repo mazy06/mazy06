@@ -96,6 +96,23 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <a href="https://github.com/mazy06/hibernate-n-plus-one-detector#pourquoi">Exemple ↗</a>
     </td>
     <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/spring-transaction-analyzer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/transaction.svg"><img src="./assets/projects/transaction-anime.svg" width="48" alt=""></picture><br><strong>Spring Transactions</strong></a><br>
+      <sup>@Transactional vérifié</sup><br>
+      <a href="https://github.com/mazy06/spring-transaction-analyzer/blob/main/docs/apercu-sombre.png">Rapport ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/spring-security-endpoint-map"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/endpoints.svg"><img src="./assets/projects/endpoints-anime.svg" width="48" alt=""></picture><br><strong>Spring Security Map</strong></a><br>
+      <sup>Adresses ouvertes</sup><br>
+      <a href="https://github.com/mazy06/spring-security-endpoint-map/blob/main/docs/apercu-sombre.png">Rapport ↗</a>
+    </td>
+    <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/entity-schema-comparator"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/schema.svg"><img src="./assets/projects/schema-anime.svg" width="48" alt=""></picture><br><strong>Entity Schema</strong></a><br>
+      <sup>Entités et migrations</sup><br>
+      <a href="https://github.com/mazy06/entity-schema-comparator/blob/main/docs/apercu-sombre.png">Rapport ↗</a>
+    </td>
+    <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/json-xml-formatter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/json-xml.svg"><img src="./assets/projects/json-xml-anime.svg" width="48" alt=""></picture><br><strong>JSON XML Formatter</strong></a><br>
       <sup>Lecture et réparation</sup><br>
       <a href="https://mazy06.github.io/json-xml-formatter/">Démo ↗</a>

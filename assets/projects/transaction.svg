@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Spring Transaction Analyzer · transaction annulée ou validée</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#f4f4ff" d="M1 2h4v1H1ZM1 3h3v1H1ZM1 4h2v1H1ZM1 5h2v1H1ZM1 6h2v1H1ZM1 7h2v1H1ZM1 8h2v1H1ZM1 9h2v1H1ZM1 10h2v1H1ZM1 11h2v1H1ZM1 12h2v1H1ZM1 13h2v1H1ZM1 14h1v1H1ZM1 15h1v1H1ZM1 16h3v1H1ZM1 17h1v1H1Z"/>
+    <path fill="#9cddff" d="M4 3h1v1H4ZM2 14h1v1H2ZM2 15h1v1H2ZM4 16h1v1H4ZM2 17h3v1H2Z"/>
+    <path fill="#f4f4ff" d="M15 2h4v1H15ZM16 3h3v1H16ZM17 4h2v1H17ZM17 5h2v1H17ZM17 6h2v1H17ZM17 7h2v1H17ZM17 8h2v1H17ZM17 9h2v1H17ZM17 10h2v1H17ZM17 11h2v1H17ZM17 12h2v1H17ZM17 13h2v1H17ZM18 14h1v1H18ZM18 15h1v1H18ZM16 16h3v1H16ZM18 17h1v1H18Z"/>
+    <path fill="#9cddff" d="M15 3h1v1H15ZM17 14h1v1H17ZM17 15h1v1H17ZM15 16h1v1H15ZM15 17h3v1H15Z"/>
+    <path fill="#ffde83" d="M8 5h4v1H8ZM6 6h6v1H6ZM6 7h2v1H6ZM5 8h2v1H5ZM5 9h2v1H5ZM5 10h2v1H5Z"/>
+    <path fill="#ff9650" d="M12 6h2v1H12ZM12 7h2v1H12ZM13 8h2v1H13ZM13 9h2v1H13ZM9 10h1v1H9ZM13 10h2v1H13ZM6 11h1v1H6ZM8 11h2v1H8ZM12 11h2v1H12ZM7 12h7v1H7ZM8 13h5v1H8ZM9 14h2v1H9Z"/>
+  </g>
+</svg>
