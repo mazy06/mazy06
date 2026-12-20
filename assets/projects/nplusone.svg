@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Hibernate N+1 Detector · requêtes en boucle</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#9cddff" d="M1 2h16v1H1ZM1 3h1v1H1ZM16 3h1v1H16ZM1 4h1v1H1ZM16 4h1v1H16ZM1 5h1v1H1ZM16 5h1v1H16Z"/>
+    <path fill="#f4f4ff" d="M2 3h1v1H2ZM6 4h8v1H6ZM2 5h1v1H2Z"/>
+    <path fill="#5684eb" d="M3 3h13v1H3ZM2 4h1v1H2ZM5 4h1v1H5ZM14 4h2v1H14ZM3 5h13v1H3Z"/>
+    <path fill="#57f4e3" d="M3 4h2v1H3Z"/>
+    <path fill="#41557b" d="M1 6h16v1H1Z"/>
+    <path fill="#41557b" d="M3 8h1v1H3ZM3 9h1v1H3ZM3 10h2v1H3Z"/>
+    <path fill="#ff75c1" d="M5 9h8v1H5Z"/>
+    <path fill="#de3980" d="M5 10h1v1H5ZM11 10h2v1H11Z"/>
+    <path fill="#f4f4ff" d="M6 10h5v1H6Z"/>
+    <path fill="#41557b" d="M3 11h1v1H3ZM3 12h1v1H3ZM3 13h2v1H3Z"/>
+    <path fill="#ff75c1" d="M5 12h8v1H5Z"/>
+    <path fill="#de3980" d="M5 13h1v1H5ZM11 13h2v1H11Z"/>
+    <path fill="#f4f4ff" d="M6 13h5v1H6Z"/>
+    <path fill="#41557b" d="M3 14h1v1H3ZM3 15h1v1H3ZM3 16h2v1H3Z"/>
+    <path fill="#ff75c1" d="M5 15h8v1H5Z"/>
+    <path fill="#de3980" d="M5 16h1v1H5ZM11 16h2v1H11Z"/>
+    <path fill="#f4f4ff" d="M6 16h5v1H6Z"/>
+    <path fill="#ffde83" d="M11 10h8v1H11ZM10 11h7v1H10ZM18 11h2v1H18ZM10 12h3v1H10ZM14 12h2v1H14ZM18 12h2v1H18ZM10 13h2v1H10ZM15 13h2v1H15ZM18 13h2v1H18ZM10 14h3v1H10ZM14 14h3v1H14ZM18 14h2v1H18ZM10 15h6v1H10ZM19 15h1v1H19ZM10 16h10v1H10Z"/>
+    <path fill="#122644" d="M17 11h1v1H17ZM13 12h1v1H13ZM16 12h2v1H16ZM12 13h3v1H12ZM17 13h1v1H17ZM13 14h1v1H13ZM17 14h1v1H17ZM16 15h3v1H16Z"/>
+    <path fill="#ff9650" d="M11 17h8v1H11Z"/>
+  </g>
+</svg>

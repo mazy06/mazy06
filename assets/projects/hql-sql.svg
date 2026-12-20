@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>HQL SQL Converter · une requête dans les deux sens</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#1cb5b6" d="M10 3h5v1H10ZM14 4h2v1H14ZM15 5h1v1H15ZM15 6h1v1H15ZM13 7h5v1H13ZM14 8h3v1H14ZM15 9h1v1H15Z"/>
+    <path fill="#ff9650" d="M4 10h1v1H4ZM3 11h3v1H3ZM2 12h5v1H2ZM4 13h1v1H4ZM4 14h1v1H4ZM4 15h2v1H4ZM5 16h5v1H5Z"/>
+    <path fill="#bc9bff" d="M2 1h6v1H2ZM1 2h1v1H1ZM1 3h1v1H1ZM1 4h1v1H1ZM1 5h1v1H1ZM1 6h1v1H1ZM1 7h1v1H1Z"/>
+    <path fill="#f4f4ff" d="M2 2h6v1H2Z"/>
+    <path fill="#7355ed" d="M8 2h1v1H8ZM8 3h1v1H8ZM8 4h1v1H8ZM8 5h1v1H8ZM8 6h1v1H8ZM8 7h1v1H8ZM2 8h6v1H2Z"/>
+    <path fill="#122644" d="M2 3h6v1H2ZM2 4h1v1H2ZM5 4h3v1H5ZM2 5h3v1H2ZM7 5h1v1H7ZM2 6h1v1H2ZM6 6h2v1H6ZM2 7h6v1H2Z"/>
+    <path fill="#57f4e3" d="M3 4h2v1H3ZM3 6h3v1H3Z"/>
+    <path fill="#ff75c1" d="M5 5h2v1H5Z"/>
+    <path fill="#9cddff" d="M12 10h6v1H12ZM11 11h1v1H11ZM18 11h1v1H18ZM12 12h6v1H12Z"/>
+    <path fill="#f4f4ff" d="M12 11h6v1H12Z"/>
+    <path fill="#5684eb" d="M11 12h1v1H11ZM18 12h1v1H18ZM11 13h8v1H11ZM12 14h6v1H12ZM11 15h1v1H11ZM18 15h1v1H18ZM11 16h8v1H11ZM12 17h6v1H12Z"/>
+    <path fill="#41557b" d="M11 14h1v1H11ZM18 14h1v1H18ZM12 15h6v1H12ZM11 17h1v1H11ZM18 17h1v1H18ZM12 18h6v1H12Z"/>
+  </g>
+</svg>

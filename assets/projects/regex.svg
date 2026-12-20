@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Regex Visual Builder · texte reconnu</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#ff75c1" d="M3 7h2v1H3ZM2 8h1v1H2ZM4 8h2v1H4ZM2 9h3v1H2Z"/>
+    <path fill="#f4f4ff" d="M3 8h1v1H3Z"/>
+    <path fill="#de3980" d="M5 9h1v1H5ZM3 10h2v1H3Z"/>
+    <path fill="#ffde83" d="M12 1h2v1H12ZM12 2h2v1H12ZM8 3h2v1H8ZM12 3h2v1H12ZM16 3h2v1H16ZM8 4h3v1H8ZM12 4h2v1H12ZM15 4h3v1H15ZM10 5h6v1H10ZM11 6h1v1H11ZM14 6h1v1H14ZM8 7h10v1H8ZM8 8h2v1H8ZM12 8h2v1H12ZM16 8h2v1H16ZM12 9h2v1H12Z"/>
+    <path fill="#ff9650" d="M10 6h1v1H10ZM15 6h1v1H15ZM10 8h1v1H10ZM15 8h1v1H15ZM8 9h2v1H8ZM16 9h2v1H16ZM12 10h2v1H12Z"/>
+    <path fill="#fff4bf" d="M12 6h2v1H12Z"/>
+    <path fill="#41557b" d="M2 14h2v1H2ZM5 14h2v1H5ZM8 14h2v1H8ZM11 14h2v1H11ZM14 14h2v1H14ZM2 15h2v1H2ZM5 15h2v1H5ZM8 15h2v1H8ZM11 15h2v1H11ZM14 15h2v1H14ZM2 16h2v1H2ZM5 16h2v1H5ZM8 16h2v1H8ZM11 16h2v1H11ZM14 16h2v1H14Z"/>
+    <path fill="#62e9a1" d="M5 14h2v1H5ZM5 15h2v1H5ZM5 16h1v1H5Z"/>
+    <path fill="#308977" d="M6 16h1v1H6Z"/>
+    <path fill="#62e9a1" d="M8 14h2v1H8ZM8 15h2v1H8ZM8 16h1v1H8Z"/>
+    <path fill="#308977" d="M9 16h1v1H9Z"/>
+    <path fill="#62e9a1" d="M11 14h2v1H11ZM11 15h2v1H11ZM11 16h1v1H11Z"/>
+    <path fill="#308977" d="M12 16h1v1H12Z"/>
+  </g>
+</svg>

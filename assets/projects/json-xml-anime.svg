@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>JSON XML Formatter · texte remis en forme</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .l1 { animation: a 6s step-end infinite }
+      .l2 { animation: b 6s step-end infinite }
+      .l3 { animation: c 6s step-end infinite }
+      .l4 { animation: e 6s step-end infinite }
+      .braces { animation: squeeze 6s step-end infinite }
+      @keyframes a { 0%,100% { transform:translateX(3px) } 20%,88% { transform:translateX(0) } }
+      @keyframes b { 0%,100% { transform:translateX(-2px) } 28%,90% { transform:translateX(0) } }
+      @keyframes c { 0%,100% { transform:translateX(1px) } 36%,92% { transform:translateX(0) } }
+      @keyframes e { 0%,100% { transform:translateX(3px) } 44%,94% { transform:translateX(0) } }
+      @keyframes squeeze { 0%,52%,60%,100% { opacity:1 } 48%,56% { opacity:.6 } }
+    }
+  </style>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <g class="braces">
+    <path fill="#57f4e3" d="M3 2h3v1H3ZM2 3h2v1H2ZM2 4h2v1H2ZM2 5h2v1H2ZM2 6h2v1H2ZM2 7h2v1H2ZM1 8h2v1H1ZM1 9h1v1H1ZM1 10h2v1H1ZM2 11h2v1H2ZM2 12h2v1H2ZM2 13h2v1H2ZM2 14h2v1H2ZM2 15h2v1H2ZM3 16h3v1H3Z"/>
+    <path fill="#1cb5b6" d="M4 3h1v1H4ZM3 8h1v1H3ZM2 9h1v1H2ZM3 10h1v1H3ZM4 15h1v1H4Z"/>
+    <path fill="#ff75c1" d="M14 2h3v1H14ZM16 3h2v1H16ZM16 4h2v1H16ZM16 5h2v1H16ZM16 6h2v1H16ZM16 7h2v1H16ZM17 8h2v1H17ZM18 9h1v1H18ZM17 10h2v1H17ZM16 11h2v1H16ZM16 12h2v1H16ZM16 13h2v1H16ZM16 14h2v1H16ZM16 15h2v1H16ZM14 16h3v1H14Z"/>
+    <path fill="#de3980" d="M15 3h1v1H15ZM16 8h1v1H16ZM17 9h1v1H17ZM16 10h1v1H16ZM15 15h1v1H15Z"/>
+  </g>
+  <g class="l1">
+    <path fill="#bc9bff" d="M6 4h3v1H6Z"/>
+    <path fill="#f4f4ff" d="M10 4h2v1H10Z"/>
+    <path fill="#7355ed" d="M6 5h3v1H6Z"/>
+    <path fill="#9cddff" d="M10 5h2v1H10Z"/>
+  </g>
+  <g class="l2">
+    <path fill="#ffde83" d="M8 7h2v1H8Z"/>
+    <path fill="#f4f4ff" d="M11 7h2v1H11Z"/>
+    <path fill="#ff9650" d="M8 8h2v1H8Z"/>
+    <path fill="#9cddff" d="M11 8h2v1H11Z"/>
+  </g>
+  <g class="l3">
+    <path fill="#62e9a1" d="M8 10h3v1H8Z"/>
+    <path fill="#f4f4ff" d="M12 10h1v1H12Z"/>
+    <path fill="#308977" d="M8 11h3v1H8Z"/>
+    <path fill="#9cddff" d="M12 11h1v1H12Z"/>
+  </g>
+  <g class="l4">
+    <path fill="#bc9bff" d="M6 13h2v1H6Z"/>
+    <path fill="#f4f4ff" d="M9 13h3v1H9Z"/>
+    <path fill="#7355ed" d="M6 14h2v1H6Z"/>
+    <path fill="#9cddff" d="M9 14h3v1H9Z"/>
+  </g>
+  </g>
+</svg>
