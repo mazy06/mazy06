@@ -93,12 +93,12 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/json-xml-formatter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/json-xml.svg"><img src="./assets/projects/json-xml-anime.svg" width="48" alt=""></picture><br><strong>JSON XML Formatter</strong></a><br>
       <sup>Lecture et réparation</sup><br>
-      <a href="https://github.com/mazy06/json-xml-formatter/blob/main/docs/texte-sombre.png">Aperçu ↗</a>
+      <a href="https://mazy06.github.io/json-xml-formatter/">Démo ↗</a>
     </td>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/regex-visual-builder"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/regex.svg"><img src="./assets/projects/regex-anime.svg" width="48" alt=""></picture><br><strong>Regex Visual Builder</strong></a><br>
       <sup>Regex en schéma</sup><br>
-      <a href="https://github.com/mazy06/regex-visual-builder/blob/main/docs/regex-sombre.png">Aperçu ↗</a>
+      <a href="https://mazy06.github.io/regex-visual-builder/">Démo ↗</a>
     </td>
   </tr>
   <tr>
