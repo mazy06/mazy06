@@ -74,17 +74,22 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <a href="https://github.com/mazy06/hql-sql-converter/blob/main/docs/hql-vers-sql-sombre.png">Aperçu ↗</a>
     </td>
     <td width="300" align="center" valign="top">
+      <a href="https://github.com/mazy06/java-architecture-analyzer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/architecture.svg"><img src="./assets/projects/architecture-anime.svg" width="48" alt=""></picture><br><strong>Java Architecture</strong></a><br>
+      <sup>Analyse et test ArchUnit</sup><br>
+      <a href="https://github.com/mazy06/java-architecture-analyzer/blob/main/docs/apercu-sombre.png">Rapport ↗</a>
+    </td>
+    <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/liquibase-migration-analyzer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/liquibase.svg"><img src="./assets/projects/liquibase-anime.svg" width="48" alt=""></picture><br><strong>Liquibase Analyzer</strong></a><br>
       <sup>Migrations risquées</sup><br>
       <a href="https://github.com/mazy06/liquibase-migration-analyzer/blob/main/docs/rapport-sombre.png">Rapport ↗</a>
     </td>
+  </tr>
+  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/tenant-leak-detector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/tenant.svg"><img src="./assets/projects/tenant-anime.svg" width="48" alt=""></picture><br><strong>Tenant Leak Detector</strong></a><br>
       <sup>Fuites multi-tenant</sup><br>
       <a href="https://github.com/mazy06/tenant-leak-detector/blob/main/docs/rapport-sombre.png">Rapport ↗</a>
     </td>
-  </tr>
-  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/hibernate-n-plus-one-detector"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/nplusone.svg"><img src="./assets/projects/nplusone-anime.svg" width="48" alt=""></picture><br><strong>Hibernate N+1</strong></a><br>
       <sup>Requêtes en boucle</sup><br>
@@ -95,13 +100,13 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <sup>Lecture et réparation</sup><br>
       <a href="https://mazy06.github.io/json-xml-formatter/">Démo ↗</a>
     </td>
+  </tr>
+  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/regex-visual-builder"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/regex.svg"><img src="./assets/projects/regex-anime.svg" width="48" alt=""></picture><br><strong>Regex Visual Builder</strong></a><br>
       <sup>Regex en schéma</sup><br>
       <a href="https://mazy06.github.io/regex-visual-builder/">Démo ↗</a>
     </td>
-  </tr>
-  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/mindmap"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/mindmap.svg"><img src="./assets/projects/mindmap-anime.svg" width="48" alt=""></picture><br><strong>Mind&#8203;Map</strong></a><br>
       <sup>Cartes mentales</sup><br>
@@ -112,13 +117,13 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <sup>Apports par repas</sup><br>
       <a href="https://mazytoufik.com/demos/nutrination/index.html#recettes">Démo ↗</a>
     </td>
+  </tr>
+  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/intendant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/intendant.svg"><img src="./assets/projects/intendant-anime.svg" width="48" alt=""></picture><br><strong>Intendant</strong></a><br>
       <sup>Audit de factures</sup><br>
       <a href="https://raw.githubusercontent.com/mazy06/intendant/main/docs/demo/intendant-s27.mp4">Vidéo ↗</a>
     </td>
-  </tr>
-  <tr>
     <td width="300" align="center" valign="top">
       <a href="https://github.com/mazy06/java-react-interview-trainer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/quiz.svg"><img src="./assets/projects/quiz-anime.svg" width="48" alt=""></picture><br><strong>Quiz Java &amp; React</strong></a><br>
       <sup>Entretien blanc</sup><br>
@@ -129,7 +134,9 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <sup>Appels bloquants</sup><br>
       <a href="https://github.com/mazy06/virtualthread-blocker">Serveur ↗</a>
     </td>
-    <td width="300" align="center" valign="top">
+  </tr>
+  <tr>
+    <td colspan="3" align="center" valign="top">
       <a href="https://github.com/mazy06/SalesTaxes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/salestaxes.svg"><img src="./assets/projects/salestaxes-anime.svg" width="48" alt=""></picture><br><strong>Sales&#8203;Taxes</strong></a><br>
       <sup>Calcul des taxes</sup><br>
       <a href="https://github.com/mazy06/SalesTaxes/blob/main/src/test/resources/json/output_2.json">Ticket ↗</a>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" role="img">
+  <title>Java Architecture Analyzer · les couches d'un projet vérifiées</title>
+  <rect width="24" height="24" rx="4" fill="#10182e"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+    <path fill="#ffde83" d="M7 12h4v1H7ZM4 13h10v1H4ZM2 14h14v1H2ZM4 15h10v1H4ZM7 16h4v1H7Z"/>
+    <path fill="#ff9650" d="M2 15h2v1H2ZM14 15h2v1H14ZM4 16h3v1H4ZM11 16h3v1H11ZM7 17h4v1H7Z"/>
+    <path fill="#57f4e3" d="M7 7h4v1H7ZM4 8h10v1H4ZM2 9h14v1H2ZM4 10h10v1H4ZM7 11h4v1H7Z"/>
+    <path fill="#1cb5b6" d="M2 10h2v1H2ZM14 10h2v1H14ZM4 11h3v1H4ZM11 11h3v1H11ZM7 12h4v1H7Z"/>
+    <path fill="#bc9bff" d="M7 2h4v1H7ZM4 3h10v1H4ZM2 4h14v1H2ZM4 5h10v1H4ZM7 6h4v1H7Z"/>
+    <path fill="#7355ed" d="M2 5h2v1H2ZM14 5h2v1H14ZM4 6h3v1H4ZM11 6h3v1H11ZM7 7h4v1H7Z"/>
+    <path fill="#122644" d="M16 12h4v1H16ZM15 13h2v1H15ZM19 13h1v1H19ZM10 14h6v1H10ZM18 14h2v1H18ZM10 15h1v1H10ZM13 15h2v1H13ZM17 15h2v1H17ZM10 16h2v1H10ZM17 16h1v1H17ZM11 17h2v1H11ZM16 17h2v1H16ZM12 18h2v1H12ZM15 18h2v1H15ZM13 19h3v1H13Z"/>
+    <path fill="#62e9a1" d="M17 13h2v1H17ZM16 14h2v1H16ZM11 15h2v1H11ZM15 15h2v1H15ZM12 16h5v1H12ZM13 17h3v1H13ZM14 18h1v1H14Z"/>
+  </g>
+</svg>
