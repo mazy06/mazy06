@@ -135,13 +135,6 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
       <a href="https://github.com/mazy06/virtualthread-blocker">Serveur ↗</a>
     </td>
   </tr>
-  <tr>
-    <td colspan="3" align="center" valign="top">
-      <a href="https://github.com/mazy06/SalesTaxes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/salestaxes.svg"><img src="./assets/projects/salestaxes-anime.svg" width="48" alt=""></picture><br><strong>Sales&#8203;Taxes</strong></a><br>
-      <sup>Calcul des taxes</sup><br>
-      <a href="https://github.com/mazy06/SalesTaxes/blob/main/src/test/resources/json/output_2.json">Ticket ↗</a>
-    </td>
-  </tr>
 </table>
 
 <p align="center"><a href="https://github.com/mazy06?tab=repositories"><strong>Tous mes dépôts →</strong></a></p>
