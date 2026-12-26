@@ -54,7 +54,7 @@ De la conception des API à la mise en production, je travaille avec **Spring Bo
     <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/activity/github-mobile-fixe.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity/github-fixe.svg">
     <source media="(max-width: 640px)" srcset="./assets/activity/github-mobile.svg">
-    <img width="100%" src="./assets/activity/github.svg" alt="Du 19 déc. 2025 au 18 déc. 2026, 5 710 contributions, 4 877 commits (747 publics et 4 130 privés), 761 pull requests et 59 issues. 24 dépôts publics et 16 privés. Activité publique sur 30 jours au 24 déc. 2026 : 155 commits et 20 pull requests.">
+    <img width="100%" src="./assets/activity/github.svg" alt="Du 19 déc. 2025 au 18 déc. 2026, 5 710 contributions, 4 877 commits (747 publics et 4 130 privés), 761 pull requests et 59 issues. 24 dépôts publics et 16 privés. Activité publique sur 30 jours au 25 déc. 2026 : 161 commits et 20 pull requests.">
   </picture>
 </p>
 
